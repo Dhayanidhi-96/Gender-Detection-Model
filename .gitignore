@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+dataset/
+*.zip
+.DS_Store
+
+# Ignore large weight files so GitHub doesn't block the push
+weights/*.pth
+
+# But keep the YOLO weights if you want, or ignore them too
+# weights/*.pt
